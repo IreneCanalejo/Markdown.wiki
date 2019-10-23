@@ -1,28 +1,29 @@
-Link (https://vignette.wikia.nocookie.net/es.pokemon/images/8/89/Vulpix_de_Alola.png/revision/latest/scale-to-width-down/2000?cb=20160801132752)
+##VULPIX DE ALOLA
+###foto (https://vignette.wikia.nocookie.net/es.pokemon/images/8/89/Vulpix_de_Alola.png/revision/latest/scale-to-width-down/2000?cb=20160801132752)
 
-Pronunciación	/'bul.piks/
+###Pronunciación	/'bul.piks/
 
-Categoría	Zorro
+###Categoría	Zorro
 
-Tipo           hielo
+###Tipo           hielo
 
-Habilidad	Manto níveo
+###Habilidad	Manto níveo
 
-Hab. oculta	Nevada
+###Hab. oculta	Nevada
 
-Peso	9,9 kg
+###Peso	9,9 kg
 
-Altura	0,6 m
+###Altura	0,6 m
 
-Color	Blanco 
+###Color	Blanco 
     
-Generación	Séptima Séptima 
+###Generación	Séptima Séptima 
 
 
 Huella	Desconocida
 
 
-Etimología
+###Etimología
 
 Su nombre proviene de la combinación de la palabra latina vulpes (zorro) y de la palabra inglesa six (seis).
 Su nombre japonés procede de 六 roku (seis) y 恨恨 kon kon (onomatopeya japonesa del zorro).
