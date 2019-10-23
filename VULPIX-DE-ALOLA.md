@@ -36,4 +36,4 @@ Está basado en el zorro polar. Se dice que Vulpix llegó a Alola junto a los se
 
 --------------------------------------------------------------------------------------------------------------------------
 
-**evolución**:(https://github.com/IreneCanalejo/Markdown/wiki/Ninetales_Alola)
+**evolución**:(https://github.com/IreneCanalejo/Markdown/wiki/NINETALES-DE-ALOLA)
