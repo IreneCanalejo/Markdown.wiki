@@ -33,3 +33,6 @@ Biología
 
 Está basado en el zorro polar. Se dice que Vulpix llegó a Alola junto a los seres humanos. Adoptó esta forma tras migrar a las montañas nevadas para evitar invadir el hábitat natural de otros Pokémon. El Vulpix de Alola vive en lo más alto de las montañas, donde
 
+--------------------------------------------------------------------------------------------------------------------------
+
+**evolución**()
