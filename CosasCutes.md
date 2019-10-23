@@ -1,8 +1,11 @@
 Link (https://vignette.wikia.nocookie.net/es.pokemon/images/8/89/Vulpix_de_Alola.png/revision/latest/scale-to-width-down/2000?cb=20160801132752)
 
 Pronunciación	/'bul.piks/
+
 Categoría	Zorro
+
 Tipo           hielo
+
 Habilidad	Manto níveo
 Hab. oculta	Nevada
 Peso	9,9 kg
