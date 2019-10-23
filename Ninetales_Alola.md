@@ -1,5 +1,6 @@
 ***NINETALES DE ALOLA***
 __________________________________________________________________________________________________________________________
+![foto]https://images.wikidexcdn.net/mwuploads/wikidex/e/e6/latest/20160801134625/Ninetales_de_Alola.png
 
 **Pronunciación**	/'nain.teils/
 
