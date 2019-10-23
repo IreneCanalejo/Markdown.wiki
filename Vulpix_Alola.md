@@ -35,4 +35,4 @@ Está basado en el zorro polar. Se dice que Vulpix llegó a Alola junto a los se
 
 --------------------------------------------------------------------------------------------------------------------------
 
-**evolución**()
+**evolución**:(https://github.com/IreneCanalejo/Markdown/wiki/Vulpix_Alola)
