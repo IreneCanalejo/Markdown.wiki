@@ -2,7 +2,7 @@
 
 ###foto (https://vignette.wikia.nocookie.net/es.pokemon/images/8/89/Vulpix_de_Alola.png/revision/latest/scale-to-width-down/2000?cb=20160801132752)
 
--*Pronunciación*	/'bul.piks/
+**Pronunciación**	/'bul.piks/
 
 ###Categoría	Zorro
 
